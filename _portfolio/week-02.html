@@ -27,7 +27,7 @@ share: false
 
 <!-- This is a link to a stylesheet which contains rules about how each element on the page should be defined-->
 <!-- Try swapping to example3.css or another, and take a look at each example.css to see if you understand it-->
-<link rel="stylesheet" type="text/css" href="/assets/css/Example3.css">
+<link rel="stylesheet" type="text/css" href="/assets/css/portfolio.css">
 
 <!-- This is a link to the vega-lite packages which we're using to make graphs -->
 <script src="https://cdn.jsdelivr.net/npm/vega@6.4.0"></script>
@@ -93,14 +93,13 @@ share: false
 
      <!-- This is a script, it's a way to run JavaScript code on the page -->
      <script>
-          let chart1 = "/assets/charts/us-diesel-price.json";
-          vegaEmbed('#Location1', chart1);  
+          let chart1 = "/assets/charts/week-02/us-diesel-price.json";
+          vegaEmbed('#Location1', chart1);
 
-          let chart2 = "/assets/charts/graph1_week2.json";
+          let chart2 = "/assets/charts/week-02/nigeria-unemployment.json";
           vegaEmbed('#Location2', chart2);
 
-          let chart3 = "/assets/charts/graph2_week2.json";
-          vegaEmbed('#Location3', chart3)
-          
+          let chart3 = "/assets/charts/week-02/us-exports.json";
+          vegaEmbed('#Location3', chart3);
      </script>
 </div>

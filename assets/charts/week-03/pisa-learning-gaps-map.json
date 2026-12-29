@@ -51,7 +51,7 @@
     }
   ],
   "data": {
-    "url": "https://raw.githubusercontent.com/DianelaEspinozaF/dianelaespinozaf.github.io/refs/heads/master/assets/charts/pisa_final_data.csv",
+    "url": "https://raw.githubusercontent.com/DianelaEspinozaF/dianelaespinozaf.github.io/refs/heads/master/assets/charts/week-03/pisa-learning-outcomes.csv",
     "format": {
       "type": "csv",
       "parse": {

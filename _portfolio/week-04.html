@@ -7,7 +7,7 @@ share: false
 ---
 <!-- This is a link to a stylesheet which contains rules about how each element on the page should be defined-->
 <!-- Try swapping to example3.css or another, and take a look at each example.css to see if you understand it-->
-<link rel="stylesheet" type="text/css" href="/assets/css/Example3.css">
+<link rel="stylesheet" type="text/css" href="/assets/css/portfolio.css">
 
 <!-- This is a link to the vega-lite packages which we're using to make graphs -->
 <script src="https://cdn.jsdelivr.net/npm/vega@6.4.0"></script>
@@ -26,7 +26,7 @@ share: false
      <!-- The body tag contains the elements that visitors to our page will see. -->
     <figure>
     <img
-     src="/assets/charts/world_bank_chart_2017.png"
+     src="/assets/charts/week-04/world-bank-lending-original.png"
      style="max-width: 100%; height: auto;"
     >
     </figure>
@@ -65,11 +65,10 @@ share: false
 
      <!-- This is a script, it's a way to run JavaScript code on the page -->
      <script>
-          let chart1 = "/assets/charts/Replication_graph_week4.json";
+          let chart1 = "/assets/charts/week-04/world-bank-lending-replication.json";
           vegaEmbed('#Location1', chart1);
 
-          let chart2 = "/assets/charts/chart_improvements.json";
+          let chart2 = "/assets/charts/week-04/world-bank-lending-improved.json";
           vegaEmbed('#Location2', chart2);
-          
      </script>
 </div>
