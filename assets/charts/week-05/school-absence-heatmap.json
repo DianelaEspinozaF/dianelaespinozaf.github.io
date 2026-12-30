@@ -1,0 +1,59 @@
+{
+  "$schema": "https://vega.github.io/schema/vega-lite/v6.json",
+  "title": {
+    "text": "School absence in England",
+    "anchor": "start",
+    "subtitle": [
+      "Percentage of possible sessions missed, autumn terms",
+      "Source: Department for Education"
+    ],
+    "subtitleColor": "grey",
+    "subtitleFontSize": 11
+  },
+  "width": 550,
+  "height": 180,
+  "background": "transparent",
+  "data": {
+    "url": "https://dianelaespinozaf.github.io/assets/charts/week-05/school_absence_england.csv",
+    "format": {"type": "csv", "parse": {"absence_rate": "number"}}
+  },
+  "mark": {"type": "rect", "stroke": "white", "strokeWidth": 2},
+  "encoding": {
+    "x": {
+      "field": "period",
+      "type": "ordinal",
+      "sort": "ascending",
+      "title": null,
+      "axis": {
+        "labelExpr": "replace(datum.label, ' Autumn term', '')",
+        "labelAngle": 0
+      }
+    },
+    "y": {
+      "field": "school_type",
+      "type": "nominal",
+      "sort": [
+        "State-funded primary",
+        "State-funded secondary",
+        "Special",
+        "Total"
+      ],
+      "title": null
+    },
+    "color": {
+      "field": "absence_rate",
+      "type": "quantitative",
+      "title": "Absence (%)",
+      "scale": {"scheme": "purples", "zero": true}
+    },
+    "tooltip": [
+      {
+        "field": "absence_rate",
+        "type": "quantitative",
+        "title": "Absence (%)",
+        "format": ".2f"
+      }
+    ]
+  },
+  "config": {"view": {"stroke": null}}
+}
