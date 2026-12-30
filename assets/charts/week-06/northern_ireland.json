@@ -1,0 +1,266 @@
+[
+  {
+    "year":2004,
+    "region":"Northern Ireland",
+    "sex":"Men",
+    "employment_rate":73.6
+  },
+  {
+    "year":2005,
+    "region":"Northern Ireland",
+    "sex":"Men",
+    "employment_rate":74.4
+  },
+  {
+    "year":2006,
+    "region":"Northern Ireland",
+    "sex":"Men",
+    "employment_rate":73.5
+  },
+  {
+    "year":2007,
+    "region":"Northern Ireland",
+    "sex":"Men",
+    "employment_rate":75.0
+  },
+  {
+    "year":2008,
+    "region":"Northern Ireland",
+    "sex":"Men",
+    "employment_rate":74.0
+  },
+  {
+    "year":2009,
+    "region":"Northern Ireland",
+    "sex":"Men",
+    "employment_rate":70.1
+  },
+  {
+    "year":2010,
+    "region":"Northern Ireland",
+    "sex":"Men",
+    "employment_rate":70.8
+  },
+  {
+    "year":2011,
+    "region":"Northern Ireland",
+    "sex":"Men",
+    "employment_rate":71.5
+  },
+  {
+    "year":2012,
+    "region":"Northern Ireland",
+    "sex":"Men",
+    "employment_rate":70.8
+  },
+  {
+    "year":2013,
+    "region":"Northern Ireland",
+    "sex":"Men",
+    "employment_rate":71.4
+  },
+  {
+    "year":2014,
+    "region":"Northern Ireland",
+    "sex":"Men",
+    "employment_rate":72.4
+  },
+  {
+    "year":2015,
+    "region":"Northern Ireland",
+    "sex":"Men",
+    "employment_rate":73.3
+  },
+  {
+    "year":2016,
+    "region":"Northern Ireland",
+    "sex":"Men",
+    "employment_rate":74.3
+  },
+  {
+    "year":2017,
+    "region":"Northern Ireland",
+    "sex":"Men",
+    "employment_rate":72.9
+  },
+  {
+    "year":2018,
+    "region":"Northern Ireland",
+    "sex":"Men",
+    "employment_rate":73.5
+  },
+  {
+    "year":2019,
+    "region":"Northern Ireland",
+    "sex":"Men",
+    "employment_rate":75.8
+  },
+  {
+    "year":2020,
+    "region":"Northern Ireland",
+    "sex":"Men",
+    "employment_rate":74.6
+  },
+  {
+    "year":2021,
+    "region":"Northern Ireland",
+    "sex":"Men",
+    "employment_rate":72.4
+  },
+  {
+    "year":2022,
+    "region":"Northern Ireland",
+    "sex":"Men",
+    "employment_rate":75.4
+  },
+  {
+    "year":2023,
+    "region":"Northern Ireland",
+    "sex":"Men",
+    "employment_rate":76.6
+  },
+  {
+    "year":2024,
+    "region":"Northern Ireland",
+    "sex":"Men",
+    "employment_rate":78.4
+  },
+  {
+    "year":2025,
+    "region":"Northern Ireland",
+    "sex":"Men",
+    "employment_rate":78.1
+  },
+  {
+    "year":2004,
+    "region":"Northern Ireland",
+    "sex":"Women",
+    "employment_rate":58.6
+  },
+  {
+    "year":2005,
+    "region":"Northern Ireland",
+    "sex":"Women",
+    "employment_rate":59.9
+  },
+  {
+    "year":2006,
+    "region":"Northern Ireland",
+    "sex":"Women",
+    "employment_rate":60.6
+  },
+  {
+    "year":2007,
+    "region":"Northern Ireland",
+    "sex":"Women",
+    "employment_rate":62.3
+  },
+  {
+    "year":2008,
+    "region":"Northern Ireland",
+    "sex":"Women",
+    "employment_rate":62.2
+  },
+  {
+    "year":2009,
+    "region":"Northern Ireland",
+    "sex":"Women",
+    "employment_rate":60.3
+  },
+  {
+    "year":2010,
+    "region":"Northern Ireland",
+    "sex":"Women",
+    "employment_rate":60.9
+  },
+  {
+    "year":2011,
+    "region":"Northern Ireland",
+    "sex":"Women",
+    "employment_rate":62.7
+  },
+  {
+    "year":2012,
+    "region":"Northern Ireland",
+    "sex":"Women",
+    "employment_rate":63.3
+  },
+  {
+    "year":2013,
+    "region":"Northern Ireland",
+    "sex":"Women",
+    "employment_rate":62.9
+  },
+  {
+    "year":2014,
+    "region":"Northern Ireland",
+    "sex":"Women",
+    "employment_rate":63.1
+  },
+  {
+    "year":2015,
+    "region":"Northern Ireland",
+    "sex":"Women",
+    "employment_rate":63.7
+  },
+  {
+    "year":2016,
+    "region":"Northern Ireland",
+    "sex":"Women",
+    "employment_rate":64.5
+  },
+  {
+    "year":2017,
+    "region":"Northern Ireland",
+    "sex":"Women",
+    "employment_rate":65.3
+  },
+  {
+    "year":2018,
+    "region":"Northern Ireland",
+    "sex":"Women",
+    "employment_rate":66.5
+  },
+  {
+    "year":2019,
+    "region":"Northern Ireland",
+    "sex":"Women",
+    "employment_rate":68.1
+  },
+  {
+    "year":2020,
+    "region":"Northern Ireland",
+    "sex":"Women",
+    "employment_rate":65.2
+  },
+  {
+    "year":2021,
+    "region":"Northern Ireland",
+    "sex":"Women",
+    "employment_rate":68.1
+  },
+  {
+    "year":2022,
+    "region":"Northern Ireland",
+    "sex":"Women",
+    "employment_rate":68.5
+  },
+  {
+    "year":2023,
+    "region":"Northern Ireland",
+    "sex":"Women",
+    "employment_rate":70.7
+  },
+  {
+    "year":2024,
+    "region":"Northern Ireland",
+    "sex":"Women",
+    "employment_rate":70.3
+  },
+  {
+    "year":2025,
+    "region":"Northern Ireland",
+    "sex":"Women",
+    "employment_rate":70.5
+  }
+]

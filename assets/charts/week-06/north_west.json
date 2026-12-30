@@ -1,0 +1,266 @@
+[
+  {
+    "year":2004,
+    "region":"North West",
+    "sex":"Men",
+    "employment_rate":76.2
+  },
+  {
+    "year":2005,
+    "region":"North West",
+    "sex":"Men",
+    "employment_rate":76.0
+  },
+  {
+    "year":2006,
+    "region":"North West",
+    "sex":"Men",
+    "employment_rate":75.7
+  },
+  {
+    "year":2007,
+    "region":"North West",
+    "sex":"Men",
+    "employment_rate":75.8
+  },
+  {
+    "year":2008,
+    "region":"North West",
+    "sex":"Men",
+    "employment_rate":74.3
+  },
+  {
+    "year":2009,
+    "region":"North West",
+    "sex":"Men",
+    "employment_rate":72.6
+  },
+  {
+    "year":2010,
+    "region":"North West",
+    "sex":"Men",
+    "employment_rate":73.3
+  },
+  {
+    "year":2011,
+    "region":"North West",
+    "sex":"Men",
+    "employment_rate":72.5
+  },
+  {
+    "year":2012,
+    "region":"North West",
+    "sex":"Men",
+    "employment_rate":72.6
+  },
+  {
+    "year":2013,
+    "region":"North West",
+    "sex":"Men",
+    "employment_rate":73.0
+  },
+  {
+    "year":2014,
+    "region":"North West",
+    "sex":"Men",
+    "employment_rate":73.6
+  },
+  {
+    "year":2015,
+    "region":"North West",
+    "sex":"Men",
+    "employment_rate":75.8
+  },
+  {
+    "year":2016,
+    "region":"North West",
+    "sex":"Men",
+    "employment_rate":75.2
+  },
+  {
+    "year":2017,
+    "region":"North West",
+    "sex":"Men",
+    "employment_rate":77.2
+  },
+  {
+    "year":2018,
+    "region":"North West",
+    "sex":"Men",
+    "employment_rate":78.3
+  },
+  {
+    "year":2019,
+    "region":"North West",
+    "sex":"Men",
+    "employment_rate":78.7
+  },
+  {
+    "year":2020,
+    "region":"North West",
+    "sex":"Men",
+    "employment_rate":77.5
+  },
+  {
+    "year":2021,
+    "region":"North West",
+    "sex":"Men",
+    "employment_rate":76.4
+  },
+  {
+    "year":2022,
+    "region":"North West",
+    "sex":"Men",
+    "employment_rate":76.7
+  },
+  {
+    "year":2023,
+    "region":"North West",
+    "sex":"Men",
+    "employment_rate":77.4
+  },
+  {
+    "year":2024,
+    "region":"North West",
+    "sex":"Men",
+    "employment_rate":75.8
+  },
+  {
+    "year":2025,
+    "region":"North West",
+    "sex":"Men",
+    "employment_rate":76.2
+  },
+  {
+    "year":2004,
+    "region":"North West",
+    "sex":"Women",
+    "employment_rate":65.1
+  },
+  {
+    "year":2005,
+    "region":"North West",
+    "sex":"Women",
+    "employment_rate":65.3
+  },
+  {
+    "year":2006,
+    "region":"North West",
+    "sex":"Women",
+    "employment_rate":65.7
+  },
+  {
+    "year":2007,
+    "region":"North West",
+    "sex":"Women",
+    "employment_rate":65.2
+  },
+  {
+    "year":2008,
+    "region":"North West",
+    "sex":"Women",
+    "employment_rate":64.5
+  },
+  {
+    "year":2009,
+    "region":"North West",
+    "sex":"Women",
+    "employment_rate":63.7
+  },
+  {
+    "year":2010,
+    "region":"North West",
+    "sex":"Women",
+    "employment_rate":64.4
+  },
+  {
+    "year":2011,
+    "region":"North West",
+    "sex":"Women",
+    "employment_rate":64.2
+  },
+  {
+    "year":2012,
+    "region":"North West",
+    "sex":"Women",
+    "employment_rate":65.0
+  },
+  {
+    "year":2013,
+    "region":"North West",
+    "sex":"Women",
+    "employment_rate":64.7
+  },
+  {
+    "year":2014,
+    "region":"North West",
+    "sex":"Women",
+    "employment_rate":65.0
+  },
+  {
+    "year":2015,
+    "region":"North West",
+    "sex":"Women",
+    "employment_rate":66.7
+  },
+  {
+    "year":2016,
+    "region":"North West",
+    "sex":"Women",
+    "employment_rate":67.9
+  },
+  {
+    "year":2017,
+    "region":"North West",
+    "sex":"Women",
+    "employment_rate":68.8
+  },
+  {
+    "year":2018,
+    "region":"North West",
+    "sex":"Women",
+    "employment_rate":69.4
+  },
+  {
+    "year":2019,
+    "region":"North West",
+    "sex":"Women",
+    "employment_rate":70.3
+  },
+  {
+    "year":2020,
+    "region":"North West",
+    "sex":"Women",
+    "employment_rate":70.6
+  },
+  {
+    "year":2021,
+    "region":"North West",
+    "sex":"Women",
+    "employment_rate":69.5
+  },
+  {
+    "year":2022,
+    "region":"North West",
+    "sex":"Women",
+    "employment_rate":70.4
+  },
+  {
+    "year":2023,
+    "region":"North West",
+    "sex":"Women",
+    "employment_rate":70.1
+  },
+  {
+    "year":2024,
+    "region":"North West",
+    "sex":"Women",
+    "employment_rate":70.7
+  },
+  {
+    "year":2025,
+    "region":"North West",
+    "sex":"Women",
+    "employment_rate":71.8
+  }
+]

@@ -1,0 +1,266 @@
+[
+  {
+    "year":2004,
+    "region":"North East",
+    "sex":"Men",
+    "employment_rate":73.6
+  },
+  {
+    "year":2005,
+    "region":"North East",
+    "sex":"Men",
+    "employment_rate":74.0
+  },
+  {
+    "year":2006,
+    "region":"North East",
+    "sex":"Men",
+    "employment_rate":73.8
+  },
+  {
+    "year":2007,
+    "region":"North East",
+    "sex":"Men",
+    "employment_rate":74.4
+  },
+  {
+    "year":2008,
+    "region":"North East",
+    "sex":"Men",
+    "employment_rate":73.1
+  },
+  {
+    "year":2009,
+    "region":"North East",
+    "sex":"Men",
+    "employment_rate":69.7
+  },
+  {
+    "year":2010,
+    "region":"North East",
+    "sex":"Men",
+    "employment_rate":70.0
+  },
+  {
+    "year":2011,
+    "region":"North East",
+    "sex":"Men",
+    "employment_rate":69.1
+  },
+  {
+    "year":2012,
+    "region":"North East",
+    "sex":"Men",
+    "employment_rate":70.0
+  },
+  {
+    "year":2013,
+    "region":"North East",
+    "sex":"Men",
+    "employment_rate":70.5
+  },
+  {
+    "year":2014,
+    "region":"North East",
+    "sex":"Men",
+    "employment_rate":72.1
+  },
+  {
+    "year":2015,
+    "region":"North East",
+    "sex":"Men",
+    "employment_rate":73.3
+  },
+  {
+    "year":2016,
+    "region":"North East",
+    "sex":"Men",
+    "employment_rate":74.8
+  },
+  {
+    "year":2017,
+    "region":"North East",
+    "sex":"Men",
+    "employment_rate":73.8
+  },
+  {
+    "year":2018,
+    "region":"North East",
+    "sex":"Men",
+    "employment_rate":74.2
+  },
+  {
+    "year":2019,
+    "region":"North East",
+    "sex":"Men",
+    "employment_rate":72.8
+  },
+  {
+    "year":2020,
+    "region":"North East",
+    "sex":"Men",
+    "employment_rate":73.7
+  },
+  {
+    "year":2021,
+    "region":"North East",
+    "sex":"Men",
+    "employment_rate":72.9
+  },
+  {
+    "year":2022,
+    "region":"North East",
+    "sex":"Men",
+    "employment_rate":73.3
+  },
+  {
+    "year":2023,
+    "region":"North East",
+    "sex":"Men",
+    "employment_rate":75.3
+  },
+  {
+    "year":2024,
+    "region":"North East",
+    "sex":"Men",
+    "employment_rate":72.0
+  },
+  {
+    "year":2025,
+    "region":"North East",
+    "sex":"Men",
+    "employment_rate":73.1
+  },
+  {
+    "year":2004,
+    "region":"North East",
+    "sex":"Women",
+    "employment_rate":62.7
+  },
+  {
+    "year":2005,
+    "region":"North East",
+    "sex":"Women",
+    "employment_rate":64.2
+  },
+  {
+    "year":2006,
+    "region":"North East",
+    "sex":"Women",
+    "employment_rate":64.1
+  },
+  {
+    "year":2007,
+    "region":"North East",
+    "sex":"Women",
+    "employment_rate":64.9
+  },
+  {
+    "year":2008,
+    "region":"North East",
+    "sex":"Women",
+    "employment_rate":64.1
+  },
+  {
+    "year":2009,
+    "region":"North East",
+    "sex":"Women",
+    "employment_rate":62.9
+  },
+  {
+    "year":2010,
+    "region":"North East",
+    "sex":"Women",
+    "employment_rate":62.5
+  },
+  {
+    "year":2011,
+    "region":"North East",
+    "sex":"Women",
+    "employment_rate":60.8
+  },
+  {
+    "year":2012,
+    "region":"North East",
+    "sex":"Women",
+    "employment_rate":62.1
+  },
+  {
+    "year":2013,
+    "region":"North East",
+    "sex":"Women",
+    "employment_rate":62.3
+  },
+  {
+    "year":2014,
+    "region":"North East",
+    "sex":"Women",
+    "employment_rate":64.8
+  },
+  {
+    "year":2015,
+    "region":"North East",
+    "sex":"Women",
+    "employment_rate":65.3
+  },
+  {
+    "year":2016,
+    "region":"North East",
+    "sex":"Women",
+    "employment_rate":66.2
+  },
+  {
+    "year":2017,
+    "region":"North East",
+    "sex":"Women",
+    "employment_rate":67.5
+  },
+  {
+    "year":2018,
+    "region":"North East",
+    "sex":"Women",
+    "employment_rate":68.1
+  },
+  {
+    "year":2019,
+    "region":"North East",
+    "sex":"Women",
+    "employment_rate":68.3
+  },
+  {
+    "year":2020,
+    "region":"North East",
+    "sex":"Women",
+    "employment_rate":69.2
+  },
+  {
+    "year":2021,
+    "region":"North East",
+    "sex":"Women",
+    "employment_rate":67.6
+  },
+  {
+    "year":2022,
+    "region":"North East",
+    "sex":"Women",
+    "employment_rate":67.9
+  },
+  {
+    "year":2023,
+    "region":"North East",
+    "sex":"Women",
+    "employment_rate":70.4
+  },
+  {
+    "year":2024,
+    "region":"North East",
+    "sex":"Women",
+    "employment_rate":68.9
+  },
+  {
+    "year":2025,
+    "region":"North East",
+    "sex":"Women",
+    "employment_rate":68.5
+  }
+]
