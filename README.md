@@ -15,4 +15,3 @@ portfolio and projects.
 
 Built with [AcademicPages](https://academicpages.github.io/),
 based on the Minimal Mistakes Jekyll theme.
-See the LICENSE file for license details.
