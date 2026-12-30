@@ -45,6 +45,12 @@
   font-weight: 300;
 }
 
+/* Bold text */
+.portfolio-week strong {
+  font-weight: 700;
+}
+
+/* Sections */
 .portfolio-week section {
   margin-bottom: 2.5em;  /* We want a little more space between sections */
 }
