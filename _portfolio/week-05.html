@@ -5,3 +5,86 @@ collection: portfolio
 permalink: /portfolio/week-05/
 share: false
 ---
+<!-- This is a link to a stylesheet which contains rules about how each element on the page should be defined-->
+<!-- Try swapping to example3.css or another, and take a look at each example.css to see if you understand it-->
+<link rel="stylesheet" type="text/css" href="/assets/css/portfolio.css">
+
+<!-- This is a link to the vega-lite packages which we're using to make graphs -->
+<script src="https://cdn.jsdelivr.net/npm/vega@6.4.0"></script>
+<script src="https://cdn.jsdelivr.net/npm/vega-lite@6.4.3"></script>
+<script src="https://cdn.jsdelivr.net/npm/vega-embed@7.3.0"></script>
+
+<style>
+     /* CSS styles can be defined here, or in a separate CSS file */
+     #chartGrid {
+          display: flex;
+     }
+</style>
+
+
+<div class="portfolio-week week-05">
+     <!-- The body tag contains the elements that visitors to our page will see. -->
+
+     <section>
+          <div class="chart-description">
+               <h2>Graph 1: Chart with a live link to an API. </h2>
+               <p class="intro-text">
+                   To address this challenge, I will use the API from the World Bank. 
+               </p>
+          </div>
+
+          <!-- This element will contain our vega-lite chart -->
+          <figure id="Location1"></figure> <!-- we give it an id so we can put a vega-lite graph here with VegaEmbed -->
+
+            <p>
+                <strong>Base URL:</strong>
+                <a href="https://api.worldbank.org/v2/">
+                    https://api.worldbank.org/v2/
+                </a>
+            </p>
+
+            <p>
+                <strong>Elements needed to call the data:</strong>
+                As I wanted to compare Peru, Chile and Colombia, I selected these countries using country/per;chl;col.
+                The indicator code SE.XPD.SECO.PC.ZS requests government expenditure per secondary student, expressed as a percentage of GDP per capita.
+                The parameters format=json and per_page=20000 request a JSON response with up to 20,000 observations per page.
+            </p>
+
+            <p>
+                <strong>Data returned:</strong>
+                The data output comes as JSON file, containing metadata in its first element and observations in its second element. Each observation contains a country, year and value. 
+                In the chart, I restrict the period to 2002–2018 because data coverage across the three countries is more complete from 2002 onwards, and 2018 is the latest year with 
+                available data in the selected series.
+            </p>
+
+            <p style="overflow-wrap: anywhere;">
+                <strong>Full API URL:</strong>
+                <a href="https://api.worldbank.org/v2/country/per;chl;col/indicator/SE.XPD.SECO.PC.ZS?format=json&per_page=20000">
+                    https://api.worldbank.org/v2/country/per;chl;col/indicator/SE.XPD.SECO.PC.ZS?format=json&per_page=20000
+                </a>
+            </p>
+     </section>
+
+
+    <section>
+          <div class="chart-description">
+               <h2>Graph 2: Scraping data </h2>
+               <p> <!-- This is a paragraph, it's the main way to display text on a web page -->
+                    
+               </p>
+          </div>
+
+          <!-- This element will contain our vega-lite chart -->
+          <figure id="Location2"></figure> <!-- we give it an id so we can put a vega-lite graph here with VegaEmbed -->
+
+     </section>
+
+     <!-- This is a script, it's a way to run JavaScript code on the page -->
+     <script>
+          let chart1 = "/assets/charts/week-05/secondary-education-spending.json";
+          vegaEmbed('#Location1', chart1);
+
+          let chart2 = "/assets/charts/week-05/world-bank-lending-improved.json";
+          vegaEmbed('#Location2', chart2);
+     </script>
+</div>

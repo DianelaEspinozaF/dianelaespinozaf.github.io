@@ -1,0 +1,66 @@
+{
+  "$schema": "https://vega.github.io/schema/vega-lite/v6.json",
+  "description": "Government expenditure per secondary student in Peru, Chile and Colombia.",
+  "title": {
+    "text": "Government expenditure per secondary student",
+    "anchor": "start",
+    "subtitle": [
+      "Percentage of GDP per capita",
+      "Source: UNESCO UIS via World Bank"
+    ],
+    "subtitleColor": "grey",
+    "subtitleFontSize": 11
+  },
+  "width": 600,
+  "height": 350,
+  "background": "transparent",
+  "data": {
+    "url": "https://api.worldbank.org/v2/country/per;chl;col/indicator/SE.XPD.SECO.PC.ZS?format=json&per_page=20000",
+    "format": {
+      "type": "json",
+      "property": "[1]"
+    }
+  },
+  "transform": [
+    {"calculate": "toNumber(datum.date)",
+    "as": "year"},
+    { "filter": "datum.year >= 2002 && datum.year <= 2018"}
+  ],
+  "mark": {
+    "type": "line",
+    "point": true,
+    "invalid": "break-paths-show-domains"
+  },
+  "encoding": {
+    "x": {
+      "field": "year",
+      "type": "quantitative",
+      "title": "Year",
+      "scale": {"zero": false},
+      "axis": {"format": "d", "tickMinStep": 1}
+    },
+    "y": {
+      "field": "value",
+      "type": "quantitative",
+      "title": "Percentage of GDP per capita"
+    },
+    "color": {
+      "field": "country.value",
+      "type": "nominal",
+      "title": "Country",
+    "scale": {
+      "domain": ["Chile", "Colombia", "Peru"],
+      "range": ["#527C82", "#C58A45", "#8064A2"]
+  }
+    },
+    "order": {
+      "field": "year",
+      "type": "quantitative"
+    }
+  },
+  "config": {
+    "view": {
+      "stroke": null
+    }
+  }
+}
