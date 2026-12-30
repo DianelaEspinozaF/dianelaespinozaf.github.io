@@ -68,15 +68,27 @@ share: false
 
     <section>
           <div class="chart-description">
-               <h2>Graph 2: Scraping data </h2>
-               <p> <!-- This is a paragraph, it's the main way to display text on a web page -->
-                    
+               <h2>Graph 2: Scraping data about School absence in England</h2>
+               <p> 
+                I scraped 
+                <a href="https://explore-education-statistics.service.gov.uk/find-statistics/pupil-absence-in-schools-in-england/2025-26-autumn-term"
+                   target="_blank" rel="noopener noreferrer">
+                    Department for Education
+                </a> 
+                tables. The main work involved converting percentages to numbers and reshaping the data from wide to long format.
                </p>
           </div>
 
           <!-- This element will contain our vega-lite chart -->
           <figure id="Location2"></figure> <!-- we give it an id so we can put a vega-lite graph here with VegaEmbed -->
 
+            <p>
+                <a href="PEGA_AQUI_EL_ENLACE_DE_COLAB"
+                    target="_blank" rel="noopener noreferrer">
+                    View the scraping notebook in Google Colab
+                </a>
+            </p>
+          
      </section>
 
      <!-- This is a script, it's a way to run JavaScript code on the page -->
