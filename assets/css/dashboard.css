@@ -1,0 +1,40 @@
+/* Page */
+body {
+  font-family: Arial, sans-serif;
+  max-width: 1100px;
+  margin: 40px auto;
+  padding: 0 20px;
+  color: #333;
+  line-height: 1.6;
+}
+
+h1 {
+  font-size: 28px;
+}
+
+/* Arrange the six charts in two columns */
+.chart-grid {
+  display: grid;
+  grid-template-columns: repeat(2, 1fr);
+  gap: 30px;
+}
+
+.chart-grid figure {
+  margin: 0;
+  overflow-x: auto;
+}
+
+/* Use one column on smaller screens */
+@media (max-width: 950px) {
+  .chart-grid {
+    grid-template-columns: 1fr;
+  }
+}
+
+/* Remove internal borders from tooltips */
+#vg-tooltip-element table,
+#vg-tooltip-element tr,
+#vg-tooltip-element th,
+#vg-tooltip-element td {
+  border: none;
+}

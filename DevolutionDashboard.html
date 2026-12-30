@@ -1,0 +1,79 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1">
+
+  <title>Employment dashboard</title>
+
+  <script src="https://cdn.jsdelivr.net/npm/vega@6.4.0"></script>
+  <script src="https://cdn.jsdelivr.net/npm/vega-lite@6.4.3"></script>
+  <script src="https://cdn.jsdelivr.net/npm/vega-embed@7.3.0"></script>
+
+  <link rel="stylesheet" href="/assets/css/dashboard.css">
+</head>
+
+<body>
+  <h1>Employment rates by sex across six UK areas</h1>
+
+<div class="chart-grid">
+  <figure id="Location1"></figure>
+  <figure id="Location2"></figure>
+  <figure id="Location3"></figure>
+  <figure id="Location4"></figure>
+  <figure id="Location5"></figure>
+  <figure id="Location6"></figure>
+</div>
+
+<p>
+  In this dashboard I compare employment rates for men and women aged 16–64 in London, North East, North West, Northern Ireland, Scotland
+  and Wales. The observations cover January–December each year, from 2004 to 2025.
+</p>
+
+<p>
+  I use the data from the ONS Annual Population Survey. I accessed this using the Nomis API (dataset NM_17_5). With a Python loop in Colab I download and prepare
+  one JSON file per area. Finally, I added a JavaScript loop to display the six charts using a shared Vega-Lite design. 
+</p>
+
+<p>
+  <a href="https://colab.research.google.com/github/DianelaEspinozaF/dianelaespinozaf.github.io/blob/master/assets/notebooks/week06_employment_by_gender_dashboard.ipynb"
+     target="_blank" rel="noopener noreferrer">
+    <strong>Open the notebook in Colab</strong>
+  </a>
+  ·
+  <a href="https://github.com/DianelaEspinozaF/dianelaespinozaf.github.io/tree/master/assets/charts/week-06"
+     target="_blank" rel="noopener noreferrer">
+    <strong>View the JSON data and chart design</strong>
+  </a>
+</p>
+
+
+<script>
+  let areas = [
+    ["london", "London"],
+    ["north_east", "North East"],
+    ["north_west", "North West"],
+    ["northern_ireland", "Northern Ireland"],
+    ["scotland", "Scotland"],
+    ["wales", "Wales"]
+  ];
+
+  fetch("/assets/charts/week-06/employment-chart.json")
+    .then(response => response.json())
+    .then(templateSpec => {
+      for (let i = 0; i < areas.length; i++) {
+        let spec = structuredClone(templateSpec);
+
+        spec.title.text = "Employment in " + areas[i][1];
+
+        spec.data.url =
+          "https://raw.githubusercontent.com/DianelaEspinozaF/dianelaespinozaf.github.io/master/assets/charts/week-06/"
+          + areas[i][0] + ".json";
+
+        vegaEmbed("#Location" + (i + 1), spec);
+      }
+    });
+</script>
+
+</body>
+</html>

@@ -84,3 +84,11 @@
   font-weight: 400;
   line-height: 1.5;
 }
+
+/* Remove internal borders from chart tooltips */
+#vg-tooltip-element table,
+#vg-tooltip-element tr,
+#vg-tooltip-element th,
+#vg-tooltip-element td {
+  border: none;
+}
