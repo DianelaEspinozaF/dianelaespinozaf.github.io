@@ -11,6 +11,13 @@ education, inequality, impact evaluation and evidence-based policy.
 The website includes my publications, blog posts, CV,
 portfolio and projects.
 
+## Coursework
+
+The PP434 portfolio contains my coursework, including charts
+and data preparation. The contributor list also includes the
+developers of the original website template, whose commit
+history has been retained.
+
 ## Credits
 
 Built with [AcademicPages](https://academicpages.github.io/),
