@@ -35,6 +35,10 @@ share: false
           <!-- VegaEmbed places the first map here -->
           <figure id="Location1"></figure>
 
+          <details>
+               <summary>Show the code</summary>
+               <pre><code id="map1-code"></code></pre>
+          </details>
           <p>
                <strong>Source:</strong>
                <a href="https://datamap.gov.wales/layers/geonode:maintained_schools_wg"
@@ -80,6 +84,11 @@ share: false
           <!-- VegaEmbed places the second map here -->
           <figure id="Location2"></figure>
 
+          <details>
+               <summary>Show the code</summary>
+               <pre><code id="map2-code"></code></pre>
+          </details>
+
           <p>
                <strong>Source:</strong>
                <a href="https://stats.gov.wales/en-GB/7be88416-50db-4a08-917d-ca6e4a17db39"
@@ -120,6 +129,20 @@ share: false
 
           let chart2 = "/assets/charts/week-07/wales_free_school_meals_map.json";
           vegaEmbed('#Location2', chart2);
+
+          fetch(chart1)
+               .then(response => response.json())
+               .then(spec => {
+                    document.getElementById("map1-code").textContent =
+                         JSON.stringify(spec, null, 2);
+               });
+
+          fetch(chart2)
+               .then(response => response.json())
+               .then(spec => {
+                    document.getElementById("map2-code").textContent =
+                         JSON.stringify(spec, null, 2);
+               });
      </script>
 
 </div>
