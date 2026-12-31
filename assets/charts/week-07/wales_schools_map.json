@@ -44,7 +44,7 @@
     },
     {
       "data": {
-        "url": "https://raw.githubusercontent.com/DianelaEspinozaF/dianelaespinozaf.github.io/master/assets/charts/week-07/wales-schools-map-data.json"
+        "url": "https://raw.githubusercontent.com/DianelaEspinozaF/dianelaespinozaf.github.io/master/assets/charts/week-07/wales_schools_map_data.json"
       },
       "transform": [
         {

@@ -21,7 +21,7 @@
       "lookup": "properties.id",
       "from": {
         "data": {
-          "url": "https://raw.githubusercontent.com/DianelaEspinozaF/dianelaespinozaf.github.io/master/assets/charts/week-07/wales-free-school-meals-map-data.json"
+          "url": "https://raw.githubusercontent.com/DianelaEspinozaF/dianelaespinozaf.github.io/master/assets/charts/week-07/wales_free_school_meals_map_data.json"
         },
         "key": "area_code",
         "fields": ["fsm_percent", "year"]
