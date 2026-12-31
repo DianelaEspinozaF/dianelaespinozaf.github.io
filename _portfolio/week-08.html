@@ -5,3 +5,119 @@ collection: portfolio
 permalink: /portfolio/week-08/
 share: false
 ---
+
+<link rel="stylesheet" type="text/css" href="/assets/css/portfolio.css">
+
+<script src="https://cdn.jsdelivr.net/npm/vega@6.4.0"></script>
+<script src="https://cdn.jsdelivr.net/npm/vega-lite@6.4.3"></script>
+<script src="https://cdn.jsdelivr.net/npm/vega-embed@7.3.0"></script>
+
+<div class="portfolio-week week-08">
+
+  <p class="intro-text">
+    I used data from twelve products, comparing medians in 2019 and 2025 and showing the middle 80% of 2025 prices. Following the TA’s approach, I used medians and percentiles to limit
+    the influence of potentially incorrect prices extracted by LLMs.
+  </p>
+
+  <p class="intro-text">
+    Credits: Data from the LSE Growth Lab’s AutoCPI project, by Richard Davies, Joshua Hellings and Finn McEvoy. 
+  </p>
+
+  <p>
+    <a href="https://colab.research.google.com/github/DianelaEspinozaF/dianelaespinozaf.github.io/blob/master/assets/notebooks/week08_menu_prices.ipynb"
+       target="_blank" rel="noopener noreferrer">
+      <strong>Open the notebook in Colab</strong>
+    </a>
+  </p>
+
+  <!-- Each section contains a chart and its resources -->
+  <section>
+    <div class="chart-description">
+      <h2>Graph 1: Changes in median menu prices</h2>
+    </div>
+
+    <figure id="Location1"></figure>
+
+    <p>
+      <strong>Source:</strong> LSE Growth Lab, AutoCPI (menu photos).
+    </p>
+
+    <p>
+      <strong>Data:</strong>
+      <a href="/assets/charts/week-08/menu_price_changes.csv"
+         target="_blank" rel="noopener noreferrer">
+        Median prices and percentage changes between 2019 and 2025
+      </a>
+    </p>
+
+    <p>
+      <strong>Vega-Lite:</strong>
+      <a href="/assets/charts/week-08/menu_price_changes_chart_2019_2025.json"
+         target="_blank" rel="noopener noreferrer">
+        Menu price changes chart
+      </a>
+    </p>
+
+    <details>
+      <summary>Show the code</summary>
+      <pre><code id="chart1-code"></code></pre>
+    </details>
+  </section>
+
+  <section>
+    <div class="chart-description">
+      <h2>Graph 2: Menu price ranges in 2025</h2>
+    </div>
+
+    <figure id="Location2"></figure>
+
+    <p>
+      <strong>Source:</strong> LSE Growth Lab, AutoCPI (menu photos).
+    </p>
+
+    <p>
+      <strong>Data:</strong>
+      <a href="/assets/charts/week-08/menu_price_ranges_2025.csv"
+         target="_blank" rel="noopener noreferrer">
+        Median prices and percentile ranges, 2025
+      </a>
+    </p>
+
+    <p>
+      <strong>Vega-Lite:</strong>
+      <a href="/assets/charts/week-08/menu_price_changes_chart_2025.json"
+         target="_blank" rel="noopener noreferrer">
+        Menu price ranges chart
+      </a>
+    </p>
+
+    <details>
+      <summary>Show the code</summary>
+      <pre><code id="chart2-code"></code></pre>
+    </details>
+  </section>
+
+  <!-- Load each specification into its figure and display its code -->
+  <script>
+    let chart1 = "/assets/charts/week-08/menu_price_changes_chart_2019_2025.json";
+    vegaEmbed('#Location1', chart1);
+
+    let chart2 = "/assets/charts/week-08/menu_price_changes_chart_2025.json";
+    vegaEmbed('#Location2', chart2);
+
+    fetch(chart1)
+      .then(response => response.json())
+      .then(spec => {
+        document.getElementById("chart1-code").textContent =
+          JSON.stringify(spec, null, 2);
+      });
+
+    fetch(chart2)
+      .then(response => response.json())
+      .then(spec => {
+        document.getElementById("chart2-code").textContent =
+          JSON.stringify(spec, null, 2);
+      });
+  </script>
+
+</div>
