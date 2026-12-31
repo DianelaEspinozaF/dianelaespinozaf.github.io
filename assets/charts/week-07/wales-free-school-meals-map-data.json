@@ -1,0 +1,156 @@
+[
+  {
+    "local_authority":"Isle of Anglesey",
+    "fsm_percent":15.9,
+    "year":"2025\/26",
+    "area_code":"W06000001",
+    "map_name":"Isle of Anglesey"
+  },
+  {
+    "local_authority":"Gwynedd",
+    "fsm_percent":12.2,
+    "year":"2025\/26",
+    "area_code":"W06000002",
+    "map_name":"Gwynedd"
+  },
+  {
+    "local_authority":"Conwy",
+    "fsm_percent":17.3,
+    "year":"2025\/26",
+    "area_code":"W06000003",
+    "map_name":"Conwy"
+  },
+  {
+    "local_authority":"Denbighshire",
+    "fsm_percent":18.3,
+    "year":"2025\/26",
+    "area_code":"W06000004",
+    "map_name":"Denbighshire"
+  },
+  {
+    "local_authority":"Flintshire",
+    "fsm_percent":19.0,
+    "year":"2025\/26",
+    "area_code":"W06000005",
+    "map_name":"Flintshire"
+  },
+  {
+    "local_authority":"Wrexham",
+    "fsm_percent":19.5,
+    "year":"2025\/26",
+    "area_code":"W06000006",
+    "map_name":"Wrexham"
+  },
+  {
+    "local_authority":"Powys",
+    "fsm_percent":11.3,
+    "year":"2025\/26",
+    "area_code":"W06000023",
+    "map_name":"Powys"
+  },
+  {
+    "local_authority":"Ceredigion",
+    "fsm_percent":13.3,
+    "year":"2025\/26",
+    "area_code":"W06000008",
+    "map_name":"Ceredigion"
+  },
+  {
+    "local_authority":"Pembrokeshire",
+    "fsm_percent":14.9,
+    "year":"2025\/26",
+    "area_code":"W06000009",
+    "map_name":"Pembrokeshire"
+  },
+  {
+    "local_authority":"Carmarthenshire",
+    "fsm_percent":16.9,
+    "year":"2025\/26",
+    "area_code":"W06000010",
+    "map_name":"Carmarthenshire"
+  },
+  {
+    "local_authority":"Swansea",
+    "fsm_percent":18.9,
+    "year":"2025\/26",
+    "area_code":"W06000011",
+    "map_name":"Swansea"
+  },
+  {
+    "local_authority":"Neath Port Talbot",
+    "fsm_percent":22.2,
+    "year":"2025\/26",
+    "area_code":"W06000012",
+    "map_name":"Neath Port Talbot"
+  },
+  {
+    "local_authority":"Bridgend",
+    "fsm_percent":20.3,
+    "year":"2025\/26",
+    "area_code":"W06000013",
+    "map_name":"Bridgend"
+  },
+  {
+    "local_authority":"Vale of Glamorgan",
+    "fsm_percent":14.0,
+    "year":"2025\/26",
+    "area_code":"W06000014",
+    "map_name":"Vale of Glamorgan"
+  },
+  {
+    "local_authority":"Rhondda Cynon Taf",
+    "fsm_percent":19.7,
+    "year":"2025\/26",
+    "area_code":"W06000016",
+    "map_name":"Rhondda Cynon Taf"
+  },
+  {
+    "local_authority":"Merthyr Tydfil",
+    "fsm_percent":21.9,
+    "year":"2025\/26",
+    "area_code":"W06000024",
+    "map_name":"Merthyr Tydfil"
+  },
+  {
+    "local_authority":"Caerphilly",
+    "fsm_percent":22.4,
+    "year":"2025\/26",
+    "area_code":"W06000018",
+    "map_name":"Caerphilly"
+  },
+  {
+    "local_authority":"Blaenau Gwent",
+    "fsm_percent":23.2,
+    "year":"2025\/26",
+    "area_code":"W06000019",
+    "map_name":"Blaenau Gwent"
+  },
+  {
+    "local_authority":"Torfaen",
+    "fsm_percent":20.9,
+    "year":"2025\/26",
+    "area_code":"W06000020",
+    "map_name":"Torfaen"
+  },
+  {
+    "local_authority":"Monmouthshire",
+    "fsm_percent":10.2,
+    "year":"2025\/26",
+    "area_code":"W06000021",
+    "map_name":"Monmouthshire"
+  },
+  {
+    "local_authority":"Newport",
+    "fsm_percent":18.6,
+    "year":"2025\/26",
+    "area_code":"W06000022",
+    "map_name":"Newport"
+  },
+  {
+    "local_authority":"Cardiff",
+    "fsm_percent":21.6,
+    "year":"2025\/26",
+    "area_code":"W06000015",
+    "map_name":"Cardiff"
+  }
+]
