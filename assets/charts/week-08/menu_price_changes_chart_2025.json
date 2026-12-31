@@ -1,0 +1,71 @@
+{
+  "$schema": "https://vega.github.io/schema/vega-lite/v6.json",
+  "title": {
+    "text": "How much do menu prices vary?",
+    "subtitle": [
+      "Points: median. Lines: middle 80% of prices, 2025.",
+      "Source: LSE Growth Lab, AutoCPI (menu photos)"
+    ],
+    "anchor": "start",
+    "fontSize": 16,
+    "subtitleFontSize": 11
+  },
+  "width": 420,
+  "height": 360,
+  "background": "transparent",
+  "data": {
+    "url": "https://raw.githubusercontent.com/DianelaEspinozaF/dianelaespinozaf.github.io/refs/heads/master/assets/charts/week-08/menu_price_ranges_2025.csv",
+    "format": {"type": "csv"}
+  },
+  "encoding": {
+    "y": {
+      "field": "product",
+      "type": "nominal",
+      "sort": {"field": "median", "order": "descending"},
+      "title": null
+    },
+    "tooltip": [
+      {"field": "product", "type": "nominal", "title": "Product"},
+      {
+        "field": "p10",
+        "type": "quantitative",
+        "title": "10th percentile (£)",
+        "format": ".2f"
+      },
+      {
+        "field": "median",
+        "type": "quantitative",
+        "title": "Median (£)",
+        "format": ".2f"
+      },
+      {
+        "field": "p90",
+        "type": "quantitative",
+        "title": "90th percentile (£)",
+        "format": ".2f"
+      }
+    ]
+  },
+  "layer": [
+    {
+      "mark": {"type": "rule", "color": "#9BBDBF", "strokeWidth": 4},
+      "encoding": {
+        "x": {
+          "field": "p10",
+          "type": "quantitative",
+          "title": "Menu price (£)",
+          "scale": {"zero": true}
+        },
+        "x2": {"field": "p90"}
+      }
+    },
+    {
+      "mark": {"type": "circle", "color": "#28666E", "size": 100, "opacity": 1},
+      "encoding": {"x": {"field": "median", "type": "quantitative"}}
+    }
+  ],
+  "config": {
+    "view": {"stroke": null},
+    "axis": {"labelFontSize": 12, "titleFontSize": 12}
+  }
+}

@@ -1,0 +1,67 @@
+{
+  "$schema": "https://vega.github.io/schema/vega-lite/v6.json",
+  "title": {
+    "text": "How have menu prices changed?",
+    "subtitle": [
+      "Change in median prices, 2019–2025 (%)",
+      "Source: LSE Growth Lab, AutoCPI (menu photos)"
+    ],
+    "anchor": "start",
+    "fontSize": 16,
+    "subtitleFontSize": 11
+  },
+  "width": 420,
+  "height": 360,
+  "background": "transparent",
+  "data": {
+    "url": "https://raw.githubusercontent.com/DianelaEspinozaF/dianelaespinozaf.github.io/refs/heads/master/assets/charts/week-08/menu_price_changes.csv",
+    "format": {"type": "csv"}
+  },
+  "encoding": {
+    "y": {"field": "product", "type": "nominal", "sort": "-x", "title": null},
+    "x": {
+      "field": "change_percent",
+      "type": "quantitative",
+      "title": "Change in median price (%)",
+      "scale": {"domain": [0, 60]}
+    },
+    "tooltip": [
+      {"field": "product", "type": "nominal", "title": "Product"},
+      {
+        "field": "median_2019",
+        "type": "quantitative",
+        "title": "2019 median (£)",
+        "format": ".2f"
+      },
+      {
+        "field": "median_2025",
+        "type": "quantitative",
+        "title": "2025 median (£)",
+        "format": ".2f"
+      },
+      {
+        "field": "change_percent",
+        "type": "quantitative",
+        "title": "Change (%)",
+        "format": ".1f"
+      }
+    ]
+  },
+  "layer": [
+    {"mark": {"type": "bar", "color": "#28666E"}},
+    {
+      "mark": {"type": "text", "align": "left", "dx": 5, "color": "#333333"},
+      "encoding": {
+        "text": {
+          "field": "change_percent",
+          "type": "quantitative",
+          "format": ".1f"
+        }
+      }
+    }
+  ],
+  "config": {
+    "view": {"stroke": null},
+    "axis": {"labelFontSize": 12, "titleFontSize": 12}
+  }
+}
