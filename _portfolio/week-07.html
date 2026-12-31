@@ -22,7 +22,6 @@ share: false
           </a>
      </p>
 
-     <!-- Each section contains a title, description and map -->
      <section>
           <div class="chart-description">
                <h2>Map 1: Coordinates map</h2>
@@ -35,6 +34,38 @@ share: false
 
           <!-- VegaEmbed places the first map here -->
           <figure id="Location1"></figure>
+
+          <p>
+               <strong>Source:</strong>
+               <a href="https://datamap.gov.wales/layers/geonode:maintained_schools_wg"
+                  target="_blank" rel="noopener noreferrer">
+                    Welsh Government — Schools in Wales, via DataMapWales
+               </a>.
+          </p>
+
+          <p>
+               <strong>Data:</strong>
+               <a href="/assets/charts/week-07/wales_schools_map_data.json"
+                  target="_blank" rel="noopener noreferrer">
+                    School locations and pupil numbers
+               </a>
+          </p>
+
+          <p>
+               <strong>Boundaries:</strong>
+               <a href="https://github.com/jhellingsdata/map-data/blob/main/gbr/LAD_WLS_2026_05.json"
+                  target="_blank" rel="noopener noreferrer">
+                    Wales local authorities
+               </a>
+          </p>
+
+          <p>
+               <strong>Vega-Lite design:</strong>
+               <a href="/assets/charts/week-07/wales_schools_map.json"
+                  target="_blank" rel="noopener noreferrer">
+                    Coordinates map specification
+               </a>
+          </p>
      </section>
 
      <section>
@@ -48,37 +79,17 @@ share: false
 
           <!-- VegaEmbed places the second map here -->
           <figure id="Location2"></figure>
-     </section>
-
-     <section>
-          <h3>Sources</h3>
 
           <p>
-               Map 1:
-               <a href="https://datamap.gov.wales/layers/geonode:maintained_schools_wg"
-                  target="_blank" rel="noopener noreferrer">
-                    Welsh Government — Schools in Wales, via DataMapWales
-               </a>.
-          </p>
-
-          <p>
-               Map 2:
+               <strong>Source:</strong>
                <a href="https://stats.gov.wales/en-GB/7be88416-50db-4a08-917d-ca6e4a17db39"
                   target="_blank" rel="noopener noreferrer">
                     Welsh Government — Free school meal eligibility, via StatsWales
                </a>.
           </p>
 
-          <h3>Data</h3>
-
           <p>
-               <a href="/assets/charts/week-07/wales_schools_map_data.json"
-                  target="_blank" rel="noopener noreferrer">
-                    School locations and pupil numbers
-               </a>
-          </p>
-
-          <p>
+               <strong>Data:</strong>
                <a href="/assets/charts/week-07/wales_free_school_meals_map_data.json"
                   target="_blank" rel="noopener noreferrer">
                     Free school meal eligibility by local authority
@@ -86,25 +97,18 @@ share: false
           </p>
 
           <p>
+               <strong>Boundaries:</strong>
                <a href="https://github.com/jhellingsdata/map-data/blob/main/gbr/LAD_WLS_2026_05.json"
                   target="_blank" rel="noopener noreferrer">
-                    Wales local authority boundaries used in the class examples
-               </a>
-          </p>
-
-          <h3>Vega-Lite designs</h3>
-
-          <p>
-               <a href="/assets/charts/week-07/wales_schools_map.json"
-                  target="_blank" rel="noopener noreferrer">
-                    Map 1: Coordinates map specification
+                    Wales local authorities
                </a>
           </p>
 
           <p>
+               <strong>Vega-Lite design:</strong>
                <a href="/assets/charts/week-07/wales_free_school_meals_map.json"
                   target="_blank" rel="noopener noreferrer">
-                    Map 2: Choropleth specification
+                    Choropleth specification
                </a>
           </p>
      </section>
