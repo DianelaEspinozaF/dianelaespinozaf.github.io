@@ -15,6 +15,13 @@ share: false
 
 <div class="portfolio-week week-07">
 
+     <p>
+          <a href="https://colab.research.google.com/github/DianelaEspinozaF/dianelaespinozaf.github.io/blob/master/assets/notebooks/week07_wales_schools_meals.ipynb"
+             target="_blank" rel="noopener noreferrer">
+               <strong>Open the notebook in Colab</strong>
+          </a>
+     </p>
+
      <!-- Each section contains a title, description and map -->
      <section>
           <div class="chart-description">
@@ -22,14 +29,7 @@ share: false
 
                <p class="intro-text">
                     Dataset last updated by the Welsh Government on 27 October 2026.
-               </p>
-
-               <p class="intro-text">
-                    Source:
-                    <a href="https://datamap.gov.wales/layers/geonode:maintained_schools_wg"
-                       target="_blank" rel="noopener noreferrer">
-                         <strong>Welsh Government — Schools in Wales, via DataMapWales</strong>
-                    </a>.
+                    The reference year for pupil numbers is not specified.
                </p>
           </div>
 
@@ -42,11 +42,6 @@ share: false
                <h2>Map 2: Choropleth</h2>
 
                <p class="intro-text">
-                    Source:
-                    <a href="https://stats.gov.wales/en-GB/7be88416-50db-4a08-917d-ca6e4a17db39"
-                       target="_blank" rel="noopener noreferrer">
-                         <strong>Welsh Government — Free school meal eligibility, via StatsWales</strong>
-                    </a>.
                     Data refer to the 2025/26 school year.
                </p>
           </div>
@@ -55,20 +50,64 @@ share: false
           <figure id="Location2"></figure>
      </section>
 
-     <p>
-          Map boundaries:
-          <a href="https://github.com/jhellingsdata/map-data/blob/main/gbr/LAD_WLS_2026_05.json"
-             target="_blank" rel="noopener noreferrer">
-               <strong>Wales local authority boundaries used in the class examples</strong>
-          </a>.
-     </p>
+     <section>
+          <h3>Sources</h3>
 
-     <p>
-          <a href="https://github.com/DianelaEspinozaF/dianelaespinozaf.github.io/tree/master/assets/charts/week-07"
-             target="_blank" rel="noopener noreferrer">
-               <strong>To see the data and map designs for each map</strong>
-          </a>
-     </p>
+          <p>
+               Map 1:
+               <a href="https://datamap.gov.wales/layers/geonode:maintained_schools_wg"
+                  target="_blank" rel="noopener noreferrer">
+                    Welsh Government — Schools in Wales, via DataMapWales
+               </a>.
+          </p>
+
+          <p>
+               Map 2:
+               <a href="https://stats.gov.wales/en-GB/7be88416-50db-4a08-917d-ca6e4a17db39"
+                  target="_blank" rel="noopener noreferrer">
+                    Welsh Government — Free school meal eligibility, via StatsWales
+               </a>.
+          </p>
+
+          <h3>Data</h3>
+
+          <p>
+               <a href="/assets/charts/week-07/wales_schools_map_data.json"
+                  target="_blank" rel="noopener noreferrer">
+                    School locations and pupil numbers
+               </a>
+          </p>
+
+          <p>
+               <a href="/assets/charts/week-07/wales_free_school_meals_map_data.json"
+                  target="_blank" rel="noopener noreferrer">
+                    Free school meal eligibility by local authority
+               </a>
+          </p>
+
+          <p>
+               <a href="https://github.com/jhellingsdata/map-data/blob/main/gbr/LAD_WLS_2026_05.json"
+                  target="_blank" rel="noopener noreferrer">
+                    Wales local authority boundaries used in the class examples
+               </a>
+          </p>
+
+          <h3>Vega-Lite designs</h3>
+
+          <p>
+               <a href="/assets/charts/week-07/wales_schools_map.json"
+                  target="_blank" rel="noopener noreferrer">
+                    Map 1: Coordinates map specification
+               </a>
+          </p>
+
+          <p>
+               <a href="/assets/charts/week-07/wales_free_school_meals_map.json"
+                  target="_blank" rel="noopener noreferrer">
+                    Map 2: Choropleth specification
+               </a>
+          </p>
+     </section>
 
      <!-- Load each map specification into its figure -->
      <script>
