@@ -5,21 +5,74 @@ collection: portfolio
 permalink: /portfolio/week-07/
 share: false
 ---
+
 <link rel="stylesheet" type="text/css" href="/assets/css/portfolio.css">
 
-<!-- This is a link to the vega-lite packages which we're using to make graphs -->
+<!-- Load the Vega packages used to display the maps -->
 <script src="https://cdn.jsdelivr.net/npm/vega@6.4.0"></script>
 <script src="https://cdn.jsdelivr.net/npm/vega-lite@6.4.3"></script>
 <script src="https://cdn.jsdelivr.net/npm/vega-embed@7.3.0"></script>
 
-<style>
-     /* CSS styles can be defined here, or in a separate CSS file */
-     #chartGrid {
-          display: flex;
-     }
-</style>
-
-
 <div class="portfolio-week week-07">
+
+     <!-- Each section contains a title, description and map -->
+     <section>
+          <div class="chart-description">
+               <h2>Map 1: Coordinates map</h2>
+
+               <p class="intro-text">
+                    Source:
+                    <a href="https://datamap.gov.wales/layers/geonode:maintained_schools_wg"
+                       target="_blank" rel="noopener noreferrer">
+                         <strong>Welsh Government — Schools in Wales, via DataMapWales</strong>
+                    </a>.
+               </p>
+          </div>
+
+          <!-- VegaEmbed places the first map here -->
+          <figure id="Location1"></figure>
+     </section>
+
+     <section>
+          <div class="chart-description">
+               <h2>Map 2: Choropleth</h2>
+
+               <p class="intro-text">
+                    Source:
+                    <a href="https://stats.gov.wales/en-GB/7be88416-50db-4a08-917d-ca6e4a17db39"
+                       target="_blank" rel="noopener noreferrer">
+                         <strong>Welsh Government — Free school meal eligibility, via StatsWales</strong>
+                    </a>.
+                    Data refer to the 2025/26 school year.
+               </p>
+          </div>
+
+          <!-- VegaEmbed places the second map here -->
+          <figure id="Location2"></figure>
+     </section>
+
+     <p>
+          Map boundaries:
+          <a href="https://github.com/jhellingsdata/map-data/blob/main/gbr/LAD_WLS_2026_05.json"
+             target="_blank" rel="noopener noreferrer">
+               <strong>Wales local authority boundaries used in the class examples</strong>
+          </a>.
+     </p>
+
+     <p>
+          <a href="https://github.com/DianelaEspinozaF/dianelaespinozaf.github.io/tree/master/assets/charts/week-07"
+             target="_blank" rel="noopener noreferrer">
+               <strong>To see the data and map designs for each map</strong>
+          </a>
+     </p>
+
+     <!-- Load each map specification into its figure -->
+     <script>
+          let chart1 = "/assets/charts/week-07/wales_schools_map.json";
+          vegaEmbed('#Location1', chart1);
+
+          let chart2 = "/assets/charts/week-07/wales_free_school_meals_map.json";
+          vegaEmbed('#Location2', chart2);
+     </script>
 
 </div>
