@@ -1,0 +1,59 @@
+{
+  "$schema": "https://vega.github.io/schema/vega-lite/v6.json",
+  "title": {
+    "text": "Free school meal eligibility in Wales",
+    "subtitle": "Percentage of pupils eligible, by local authority, 2025/26",
+    "subtitleColor": "grey",
+    "anchor": "start",
+    "fontSize": 16,
+    "subtitleFontSize": 12
+  },
+  "width": 400,
+  "height": 450,
+  "background": "transparent",
+  "data": {
+    "url": "https://raw.githubusercontent.com/jhellingsdata/map-data/refs/heads/main/gbr/LAD_WLS_2026_05.json",
+    "format": {"type": "topojson", "feature": "geog"}
+  },
+  "projection": {"type": "mercator"},
+  "transform": [
+    {
+      "lookup": "properties.id",
+      "from": {
+        "data": {
+          "url": "https://raw.githubusercontent.com/DianelaEspinozaF/dianelaespinozaf.github.io/master/assets/charts/week-07/wales-free-school-meals-map-data.json"
+        },
+        "key": "area_code",
+        "fields": ["fsm_percent", "year"]
+      }
+    }
+  ],
+  "mark": {"type": "geoshape", "stroke": "white", "strokeWidth": 0.8},
+  "encoding": {
+    "color": {
+      "condition": {
+        "test": "isValid(datum.fsm_percent)",
+        "field": "fsm_percent",
+        "type": "quantitative",
+        "title": "Eligible pupils (%)",
+        "scale": {"domain": [0, 25], "range": ["#edf5f4", "#28666E"]},
+        "legend": {"format": ".0f"}
+      },
+      "value": "#d9d9d9"
+    },
+    "tooltip": [
+      {
+        "field": "properties.name",
+        "type": "nominal",
+        "title": "Local authority"
+      },
+      {
+        "field": "fsm_percent",
+        "type": "quantitative",
+        "title": "Eligible pupils (%)",
+        "format": ".1f"
+      }
+    ]
+  },
+  "config": {"view": {"stroke": null}}
+}
