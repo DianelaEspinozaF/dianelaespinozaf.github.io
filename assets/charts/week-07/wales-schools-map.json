@@ -1,0 +1,84 @@
+{
+  "$schema": "https://vega.github.io/schema/vega-lite/v6.json",
+  "title": {
+    "text": "Schools in Wales",
+    "subtitle": "Each circle represents a school, with its size indicating the number of pupils.",
+    "anchor": "start",
+    "fontSize": 16,
+    "subtitleFontSize": 12
+  },
+  "width": 400,
+  "height": 450,
+  "background": "transparent",
+  "projection": {"type": "mercator"},
+  "params": [
+    {
+      "name": "selected_level",
+      "value": "All schools",
+      "bind": {
+        "input": "select",
+        "name": "School level: ",
+        "options": [
+          "All schools",
+          "Nursery",
+          "Primary",
+          "Secondary",
+          "Middle",
+          "Special"
+        ]
+      }
+    }
+  ],
+  "layer": [
+    {
+      "data": {
+        "url": "https://raw.githubusercontent.com/jhellingsdata/map-data/refs/heads/main/gbr/LAD_WLS_2026_05.json",
+        "format": {"type": "topojson", "feature": "geog"}
+      },
+      "mark": {
+        "type": "geoshape",
+        "fill": "#e8e8e8",
+        "stroke": "white",
+        "strokeWidth": 0.8
+      }
+    },
+    {
+      "data": {
+        "url": "https://raw.githubusercontent.com/DianelaEspinozaF/dianelaespinozaf.github.io/master/assets/charts/week-07/wales-schools-map-data.json"
+      },
+      "transform": [
+        {
+          "filter": "selected_level === 'All schools' || datum.school_level === selected_level"
+        }
+      ],
+      "mark": {"type": "circle", "color": "#B65C3A", "opacity": 0.5},
+      "encoding": {
+        "longitude": {"field": "longitude", "type": "quantitative"},
+        "latitude": {"field": "latitude", "type": "quantitative"},
+        "size": {
+          "field": "pupils",
+          "type": "quantitative",
+          "title": "Number of pupils",
+          "scale": {"type": "linear", "domain": [0, 2500], "range": [0, 300]},
+          "legend": {"values": [100, 500, 1000, 2000], "format": ",d"}
+        },
+        "tooltip": [
+          {"field": "school_name", "type": "nominal", "title": "School"},
+          {"field": "school_level", "type": "nominal", "title": "School level"},
+          {
+            "field": "local_authority",
+            "type": "nominal",
+            "title": "Local authority"
+          },
+          {
+            "field": "pupils",
+            "type": "quantitative",
+            "title": "Pupils",
+            "format": ",d"
+          }
+        ]
+      }
+    }
+  ],
+  "config": {"view": {"stroke": null}}
+}

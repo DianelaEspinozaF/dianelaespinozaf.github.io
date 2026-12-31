@@ -92,3 +92,11 @@
 #vg-tooltip-element td {
   border: none;
 }
+
+.vega-bind {
+  font-size: 12px;
+}
+
+.vega-bind select {
+  font-size: 12px;
+}
