@@ -48,7 +48,12 @@
   },
   "layer": [
     {
-      "mark": {"type": "rule", "color": "#9BBDBF", "strokeWidth": 4},
+      "mark": {
+        "type": "rule",
+        "color": "#858044",
+        "opacity": 0.4,
+        "strokeWidth": 4
+      },
       "encoding": {
         "x": {
           "field": "p10",
@@ -60,7 +65,12 @@
       }
     },
     {
-      "mark": {"type": "circle", "color": "#28666E", "size": 100, "opacity": 1},
+      "mark": {
+        "type": "circle",
+        "color": "#858044",
+        "size": 100,
+        "opacity": 0.8
+      },
       "encoding": {"x": {"field": "median", "type": "quantitative"}}
     }
   ],

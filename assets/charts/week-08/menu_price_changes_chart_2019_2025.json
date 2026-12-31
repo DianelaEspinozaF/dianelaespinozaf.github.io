@@ -48,7 +48,7 @@
     ]
   },
   "layer": [
-    {"mark": {"type": "bar", "color": "#28666E"}},
+    {"mark": {"type": "bar", "color": "#BE9138"}},
     {
       "mark": {"type": "text", "align": "left", "dx": 5, "color": "#333333"},
       "encoding": {
