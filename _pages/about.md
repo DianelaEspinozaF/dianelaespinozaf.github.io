@@ -7,9 +7,9 @@ redirect_from:
   - /about.html
 ---
 
-Hi! I'm Dianela, an economist from Chiclayo, Peru, currently pursuing a [Master's in Data Science and Public Policy](https://www.lse.ac.uk/study-at-lse/Graduate/degree-programmes-2024/MPA-Data-Science-for-Public-Policy) at the London School of Economics (LSE) as a [winner of the Peruvian Scholarship for Public Service](https://www.lse.ac.uk/school-of-public-policy/news/students/Peruscholarship).
+Hi! I'm Dianela, an economist from Chiclayo, Peru, currently pursuing an [MPA in Data Science for Public Policy](https://www.lse.ac.uk/study-at-lse/Graduate/degree-programmes-2024/MPA-Data-Science-for-Public-Policy) at the London School of Economics (LSE) as a [recipient of the Peruvian Scholarship for Public Service](https://www.lse.ac.uk/school-of-public-policy/news/students/Peruscholarship). I am also a WBG Pioneer Intern in the Development Impact Unit at the [World Bank Group](https://www.worldbank.org/).
 
-My research focuses on using rigorous quantitative methods to evaluate social programs and understand educational inequalities. I am particularly interested in education, early childhood development, conditional cash transfers, and the role of data science in informing evidence-based policy in developing countries.
+My research focuses on using rigorous quantitative methods to evaluate social programs and understand educational inequalities. I am particularly interested in education, early childhood development, impact evaluation, and the role of data science in informing evidence-based policy in developing countries.
 
 Before LSE, I worked as a Research Assistant at [GRADE](https://www.grade.org.pe/) on the [Young Lives](https://www.younglives.org.uk/) longitudinal study ([Niños del Milenio](https://www.ninosdelmilenio.org/) in Peru), and as a Research Intern at [Innovations for Poverty Action](https://poverty-action.org/), where I contributed to projects on gender gaps in STEM and intercultural bilingual education.
 
